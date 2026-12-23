@@ -37,4 +37,5 @@ h2{font-size:1.3rem;border:0;border-left:4px solid #a3132f;padding-left:14px;mar
 @media(max-width:640px){.home{grid-template-columns:1fr;gap:16px}}
 header{align-items:center;gap:14px;border:0;padding:36px 0 0}.name{font-size:2.3rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase}nav{width:100%;justify-content:center;gap:56px;padding:9px 0;border-top:3px solid #8c1128;border-bottom:1px solid #8c1128}nav a{font-variant:small-caps;letter-spacing:.08em}nav a[aria-current]{color:#8c1128;font-weight:700}
 @media(max-width:560px){header{flex-direction:column;gap:12px}nav{gap:20px}}
-.scholar svg{width:1.1em;height:1.1em;vertical-align:-.18em;margin-right:6px;fill:currentColor}
+.ico{display:inline-block;width:1.15em;height:1.05em;margin-right:7px;text-align:center;vertical-align:-.17em}
+i.ico{font-size:1.15em;height:auto;width:1em;vertical-align:-.08em}
